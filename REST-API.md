@@ -50,7 +50,7 @@
 ```
 {
   "ready": false,
-  "latch": false
+  "latched": false
 }
 ```
 ### URL
@@ -59,7 +59,7 @@
 ```
 {
   "ready": true,
-  "latch": false
+  "latched": false
 }
 ```
 ## Interlock - Machine Ready - Latch
@@ -69,7 +69,7 @@
 ```
 {
   "ready": true,
-  "latch": false
+  "latched": false
 }
 ```
 ### URL
@@ -78,7 +78,7 @@
 ```
 {
   "ready": true,
-  "latch": true
+  "latched": true
 }
 ```
 ## Interlock - Good Board
