@@ -64,15 +64,6 @@
 ```
 ## Interlock - Machine Ready - Latch
 ### URL
-`GET` `/api/multiplug.ext.smema/1/lane/interlock/ready/latch/?index=0`
-### JSON Response Example
-```
-{
-  "ready": true,
-  "latched": false
-}
-```
-### URL
 `POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/latch/?index=0&enable=true`
 ### JSON Response Example
 ```
