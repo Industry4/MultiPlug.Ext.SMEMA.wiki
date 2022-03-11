@@ -1,0 +1,224 @@
+## Lane Directory
+### URL
+`GET` `/api/multiplug.ext.smema/1/lanes/`
+### JSON Response Example
+```
+[
+  {
+    "index": 0,
+    "guid": "fc06dc98-911f-4715-91fc-e9941a54172a",
+    "lane": "1",
+    "machine": "Machine 1"
+  }
+]
+```
+## Interlock
+### URL
+`GET` `/api/multiplug.ext.smema/1/lane/interlock/?index=0`
+### JSON Response Example
+```
+{
+  "open": {
+    "ready": false,
+    "good": true,
+    "bad": true
+  },
+  "latched": {
+    "ready": true,
+    "good": true,
+    "bad": true
+  },
+  "diverted": {
+    "good": false,
+    "bad": false
+  },
+  "divertedLatched": {
+    "good": false,
+    "bad": false
+  },
+  "blocked": {
+    "ready": true,
+    "good": false,
+    "bad": false
+  }
+}
+```
+## Interlock - Machine Ready
+### URL
+`GET` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0`
+### JSON Response Example
+```
+{
+  "ready": false,
+  "latch": false
+}
+```
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "ready": true,
+  "latch": false
+}
+```
+## Interlock - Machine Ready - Latch
+### URL
+`GET` `/api/multiplug.ext.smema/1/lane/interlock/ready/latch/?index=0`
+### JSON Response Example
+```
+{
+  "ready": true,
+  "latch": false
+}
+```
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/latch/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "ready": true,
+  "latch": true
+}
+```
+## Interlock - Good Board
+### URL
+`GET` `/api/multiplug.ext.smema/1/lane/interlock/good/?index=0`
+### JSON Response Example
+```
+{
+  "good": false,
+  "latched": false,
+  "diverted": false,
+  "divertedLatched": false
+}
+```
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "good": true,
+  "latched": false,
+  "diverted": false,
+  "divertedLatched": false
+}
+```
+## Interlock - Good Board - Latch
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/latch/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "good": true,
+  "latched": true,
+  "diverted": false,
+  "divertedLatched": false
+}
+```
+## Interlock - Good Board - Divert
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/divert/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "good": true,
+  "latched": true,
+  "diverted": true,
+  "divertedLatched": false
+}
+```
+## Interlock - Good Board - Divert - Latch
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/divert/latch?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "good": true,
+  "latched": true,
+  "diverted": true,
+  "divertedLatched": true
+}
+```
+## Interlock - Bad Board
+### URL
+`GET` `/api/multiplug.ext.smema/1/lane/interlock/bad/?index=0`
+### JSON Response Example
+```
+{
+  "bad": false,
+  "latched": false,
+  "diverted": false,
+  "divertedLatched": false
+}
+```
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "bad": true,
+  "latched": false,
+  "diverted": false,
+  "divertedLatched": false
+}
+```
+## Interlock - Bad Board - Latch
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/latch/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "bad": true,
+  "latched": true,
+  "diverted": false,
+  "divertedLatched": false
+}
+```
+## Interlock - Bad Board - Divert
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "bad": true,
+  "latched": true,
+  "diverted": true,
+  "divertedLatched": false
+}
+```
+## Interlock - Bad Board - Divert - Latch
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch?index=0&enable=1`
+### JSON Response Example
+```
+{
+  "bad": true,
+  "latched": true,
+  "diverted": true,
+  "divertedLatched": true
+}
+```
+## SMEMA I/O
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/smema/?index=0`
+### JSON Response Example
+```
+{
+  "upline": {
+    "ready": false,
+    "good": true,
+    "bad": true
+  },
+  "downline": {
+    "ready": true,
+    "good": true,
+    "bad": true
+  },
+  "blocked": {
+    "ready": true,
+    "good": false,
+    "bad": false
+  }
+}
+```
