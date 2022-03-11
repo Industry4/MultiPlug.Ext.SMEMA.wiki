@@ -54,7 +54,7 @@
 }
 ```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -73,7 +73,7 @@
 }
 ```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/latch/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/latch/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -94,7 +94,7 @@
 }
 ```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -106,7 +106,7 @@
 ```
 ## Interlock - Good Board - Latch
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/latch/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/latch/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -118,7 +118,7 @@
 ```
 ## Interlock - Good Board - Divert
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/divert/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/divert/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -130,7 +130,7 @@
 ```
 ## Interlock - Good Board - Divert - Latch
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/divert/latch?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/divert/latch?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -153,7 +153,7 @@
 }
 ```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -165,7 +165,7 @@
 ```
 ## Interlock - Bad Board - Latch
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/latch/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/latch/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -177,7 +177,7 @@
 ```
 ## Interlock - Bad Board - Divert
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -189,7 +189,7 @@
 ```
 ## Interlock - Bad Board - Divert - Latch
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch?index=0&enable=1`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch?index=0&enable=true`
 ### JSON Response Example
 ```
 {
