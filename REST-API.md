@@ -222,3 +222,19 @@
   }
 }
 ```
+## System Power
+## Restart
+### URL
+`POST` `/api/multiplug.ext.smema/power/restart/`
+### JSON Response Example
+```
+{}
+```
+## Shutdown
+### URL
+`POST` `/api/multiplug.ext.smema/power/shutdown/`
+### JSON Response Example
+```
+{}
+```
+
