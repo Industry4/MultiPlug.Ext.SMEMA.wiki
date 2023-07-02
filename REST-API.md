@@ -1,5 +1,6 @@
 Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Industry4/MultiPlug.Ext.SMEMA/issues/7)
 
+### Lane Directory
 * [/api/multiplug.ext.smema/1/lanes/](#lane-directory)
 ### Interlocks
 * [/api/multiplug.ext.smema/1/lane/interlock/ready/](#interlock---machine-ready)
