@@ -93,14 +93,16 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 }
 ```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=true`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/good/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
-  "good": true,
-  "latched": false,
-  "diverted": false,
-  "divertedLatched": false
+    "good": true,
+    "latched": false,
+    "diverted": false,
+    "divertedLatched": false,
+    "flip": false,
+    "flipLatched": false
 }
 ```
 ## Interlock - Good Board - Latch
@@ -173,10 +175,12 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### JSON Response Example
 ```
 {
-  "bad": false,
-  "latched": false,
-  "diverted": false,
-  "divertedLatched": false
+    "bad": false,
+    "latched": false,
+    "diverted": false,
+    "divertedLatched": false,
+    "flip": false,
+    "flipLatched": false
 }
 ```
 ### URL
