@@ -250,7 +250,7 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ```
 ## Interlock - Bad Board - Divert - Latch
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch?index=0&enable=true`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
