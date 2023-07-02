@@ -1,3 +1,6 @@
+Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Industry4/MultiPlug.Ext.SMEMA/issues/7)
+
+
 ## Lane Directory
 ### URL
 `GET` `/api/multiplug.ext.smema/1/lanes/`
