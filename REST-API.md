@@ -45,7 +45,7 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
         "ready": false,
         "good": false,
         "bad": false,
-        "flip": true
+        "flip": false
     }
 }
 ```
@@ -84,10 +84,12 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### JSON Response Example
 ```
 {
-  "good": false,
-  "latched": false,
-  "diverted": false,
-  "divertedLatched": false
+    "good": false,
+    "latched": false,
+    "diverted": false,
+    "divertedLatched": false,
+    "flip": false,
+    "flipLatched": false
 }
 ```
 ### URL
