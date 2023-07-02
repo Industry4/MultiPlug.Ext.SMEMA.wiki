@@ -4,7 +4,7 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 * GET [/api/multiplug.ext.smema/1/lanes/](#lane-directory)
 ### Interlocks
 * GET POST /api/multiplug.ext.smema/1/lane/interlock/[ready/](#interlock---machine-ready)
-* POST /api/multiplug.ext.smema/1/lane/interlock/ready/[latch/](#interlock---machine-ready---latch)
+* POST /api/multiplug.ext.smema/1/lane/interlock/[ready/latch/](#interlock---machine-ready---latch)
 * GET POST /api/multiplug.ext.smema/1/lane/interlock/[good/](#interlock---good-board)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/latch/](#interlock---good-board---latch)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/divert/](#interlock---good-board---divert)
