@@ -5,18 +5,21 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### Interlocks
 * GET POST /api/multiplug.ext.smema/1/lane/interlock/[ready/](#interlock---machine-ready)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[ready/latch/](#interlock---machine-ready---latch)
+
 * GET POST /api/multiplug.ext.smema/1/lane/interlock/[good/](#interlock---good-board)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/latch/](#interlock---good-board---latch)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/divert/](#interlock---good-board---divert)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/divert/latch](#interlock---good-board---divert---latch)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/flip/](#interlock---good-board---flip)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[good/divert/flip/](#interlock---good-board---divert---flip)
+
 * GET POST /api/multiplug.ext.smema/1/lane/interlock/[bad/](#interlock---bad-board)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[bad/latch/](#interlock---bad-board---latch)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[bad/divert/](#interlock---bad-board---divert)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[bad/divert/latch](#interlock---bad-board---divert---latch)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[bad/flip/](#interlock---bad-board---flip)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[bad/divert/flip/](#interlock---bad-board---divert---flip)
+
 * GET POST /api/multiplug.ext.smema/1/lane/interlock/[flip/](#interlock---flip-board)
 * POST /api/multiplug.ext.smema/1/lane/interlock/[flip/latch/](#interlock---flip-board---latch)
 
