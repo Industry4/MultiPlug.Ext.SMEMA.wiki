@@ -5,24 +5,23 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### Interlocks
 * [/api/multiplug.ext.smema/1/lane/interlock/ready/](#interlock---machine-ready)
 * [/api/multiplug.ext.smema/1/lane/interlock/ready/latch/](#interlock---machine-ready---latch)
-* /api/multiplug.ext.smema/1/lane/interlock/good
-* /api/multiplug.ext.smema/1/lane/interlock/good/latch/
-* /api/multiplug.ext.smema/1/lane/interlock/good/divert/
-* /api/multiplug.ext.smema/1/lane/interlock/good/divert/latch
-* /api/multiplug.ext.smema/1/lane/interlock/good/flip/
-* /api/multiplug.ext.smema/1/lane/interlock/good/divert/flip/
-* /api/multiplug.ext.smema/1/lane/interlock/bad/
-* /api/multiplug.ext.smema/1/lane/interlock/bad/
-* /api/multiplug.ext.smema/1/lane/interlock/bad/latch/
-* /api/multiplug.ext.smema/1/lane/interlock/bad/divert/
-* /api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch
-* /api/multiplug.ext.smema/1/lane/interlock/bad/flip/
-* /api/multiplug.ext.smema/1/lane/interlock/bad/divert/flip/
-* /api/multiplug.ext.smema/1/lane/interlock/flip/
-* /api/multiplug.ext.smema/1/lane/interlock/flip/latch/
+* [/api/multiplug.ext.smema/1/lane/interlock/good](#interlock---good-board)
+* [/api/multiplug.ext.smema/1/lane/interlock/good/latch/](#interlock---good-board---latch)
+* [/api/multiplug.ext.smema/1/lane/interlock/good/divert/](#interlock---good-board---divert)
+* [/api/multiplug.ext.smema/1/lane/interlock/good/divert/latch](#interlock---good-board---divert---latch)
+* [/api/multiplug.ext.smema/1/lane/interlock/good/flip/](#interlock---good-board---flip)
+* [/api/multiplug.ext.smema/1/lane/interlock/good/divert/flip/](#interlock---good-board---divert---flip)
+* [/api/multiplug.ext.smema/1/lane/interlock/bad/](#interlock---bad-board)
+* [/api/multiplug.ext.smema/1/lane/interlock/bad/latch/](#interlock---bad-board---latch)
+* [/api/multiplug.ext.smema/1/lane/interlock/bad/divert/](#interlock---bad-board---divert)
+* [/api/multiplug.ext.smema/1/lane/interlock/bad/divert/latch](#interlock---bad-board---divert---latch)
+* [/api/multiplug.ext.smema/1/lane/interlock/bad/flip/](#interlock---bad-board---flip)
+* [/api/multiplug.ext.smema/1/lane/interlock/bad/divert/flip/](#interlock---bad-board---divert---flip)
+* [/api/multiplug.ext.smema/1/lane/interlock/flip/](#interlock---flip-board)
+* [/api/multiplug.ext.smema/1/lane/interlock/flip/latch/](#interlock---flip-board---latch)
 
 ### SMEMA I/O
-/api/multiplug.ext.smema/1/lane/smema/
+* [/api/multiplug.ext.smema/1/lane/smema/](#smema-io-1)
 
 
 ## Lane Directory
