@@ -21,11 +21,11 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 * POST /api/multiplug.ext.smema/1/lane/interlock/[flip/latch/](#interlock---flip-board---latch)
 
 ### SMEMA I/O
-* GET [/api/multiplug.ext.smema/1/lane/smema/](#smema-io-1)
+* GET /api/multiplug.ext.smema/1/lane/[smema/](#smema-io-1)
 
 ### Power
-* POST [/api/multiplug.ext.smema/power/restart/](#system-power---restart)
-* POST [/api/multiplug.ext.smema/power/shutdown/](#system-power---shutdown)
+* POST /api/multiplug.ext.smema/[power/restart/](#system-power---restart)
+* POST /api/multiplug.ext.smema/[power/shutdown/](#system-power---shutdown)
 
 
 ## Lane Directory
