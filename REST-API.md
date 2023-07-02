@@ -21,29 +21,32 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### JSON Response Example
 ```
 {
-  "open": {
-    "ready": false,
-    "good": true,
-    "bad": true
-  },
-  "latched": {
-    "ready": true,
-    "good": true,
-    "bad": true
-  },
-  "diverted": {
-    "good": false,
-    "bad": false
-  },
-  "divertedLatched": {
-    "good": false,
-    "bad": false
-  },
-  "blocked": {
-    "ready": true,
-    "good": false,
-    "bad": false
-  }
+    "open": {
+        "ready": false,
+        "good": false,
+        "bad": false,
+        "flip": false
+    },
+    "latched": {
+        "ready": false,
+        "good": false,
+        "bad": false,
+        "flip": false
+    },
+    "diverted": {
+        "good": false,
+        "bad": false
+    },
+    "divertedLatched": {
+        "good": false,
+        "bad": false
+    },
+    "blocked": {
+        "ready": false,
+        "good": false,
+        "bad": false,
+        "flip": true
+    }
 }
 ```
 ## Interlock - Machine Ready
