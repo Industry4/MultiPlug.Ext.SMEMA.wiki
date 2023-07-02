@@ -267,8 +267,16 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 }
 ```
 ## Interlock - Flip Board
+`GET` `/api/multiplug.ext.smema/1/lane/interlock/flip/?index=0`
+### JSON Response Example
+```
+{
+    "flip": false,
+    "flipLatched": false
+}
+```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/flip/?index=0&enable=true`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/flip/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
@@ -278,7 +286,7 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ```
 ## Interlock - Flip Board - Latch
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/flip/latch/?index=0&enable=true`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/flip/latch/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
