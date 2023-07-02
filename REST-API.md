@@ -321,25 +321,28 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ```
 ## SMEMA I/O
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/smema/?index=0`
+`GET` `/api/multiplug.ext.smema/1/lane/smema/?index=0`
 ### JSON Response Example
 ```
 {
-  "upline": {
-    "ready": false,
-    "good": true,
-    "bad": true
-  },
-  "downline": {
-    "ready": true,
-    "good": true,
-    "bad": true
-  },
-  "blocked": {
-    "ready": true,
-    "good": false,
-    "bad": false
-  }
+    "upline": {
+        "ready": false,
+        "good": false,
+        "bad": false,
+        "flip": true
+    },
+    "downline": {
+        "ready": false,
+        "good": false,
+        "bad": false,
+        "flip": false
+    },
+    "blocked": {
+        "ready": false,
+        "good": false,
+        "bad": false,
+        "flip": true
+    }
 }
 ```
 ## System Power - Restart
