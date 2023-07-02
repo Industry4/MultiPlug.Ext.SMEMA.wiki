@@ -180,14 +180,16 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 }
 ```
 ### URL
-`POST` `/api/multiplug.ext.smema/1/lane/interlock/ready/?index=0&enable=true`
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/?index=0&enable=true`
 ### JSON Response Example
 ```
 {
-  "bad": true,
-  "latched": false,
-  "diverted": false,
-  "divertedLatched": false
+    "bad": true,
+    "latched": false,
+    "diverted": false,
+    "divertedLatched": false,
+    "flip": true,
+    "flipLatched": false
 }
 ```
 ## Interlock - Bad Board - Latch
@@ -196,10 +198,12 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### JSON Response Example
 ```
 {
-  "bad": true,
-  "latched": true,
-  "diverted": false,
-  "divertedLatched": false
+    "bad": false,
+    "latched": true,
+    "diverted": false,
+    "divertedLatched": false,
+    "flip": false,
+    "flipLatched": false
 }
 ```
 ## Interlock - Bad Board - Divert
@@ -208,10 +212,12 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### JSON Response Example
 ```
 {
-  "bad": true,
-  "latched": true,
-  "diverted": true,
-  "divertedLatched": false
+    "bad": false,
+    "latched": false,
+    "diverted": true,
+    "divertedLatched": false,
+    "flip": false,
+    "flipLatched": false
 }
 ```
 ## Interlock - Bad Board - Divert - Latch
@@ -220,10 +226,60 @@ Version 1.0.14 introduced a SMEMA Board Flip: [Read More](https://github.com/Ind
 ### JSON Response Example
 ```
 {
-  "bad": true,
-  "latched": true,
-  "diverted": true,
-  "divertedLatched": true
+    "bad": false,
+    "latched": false,
+    "diverted": true,
+    "divertedLatched": false,
+    "flip": false,
+    "flipLatched": false
+}
+```
+## Interlock - Bad Board - Flip
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/flip/latch?index=0&enable=true`
+### JSON Response Example
+```
+{
+    "bad": true,
+    "latched": false,
+    "diverted": false,
+    "divertedLatched": false,
+    "flip": true,
+    "flipLatched": false
+}
+```
+## Interlock - Bad Board - Divert - Flip
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/divert/flip/?index=0&enable=true`
+### JSON Response Example
+```
+{
+    "bad": false,
+    "latched": false,
+    "diverted": true,
+    "divertedLatched": false,
+    "flip": true,
+    "flipLatched": false
+}
+```
+## Interlock - Flip Board
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/flip/?index=0&enable=true`
+### JSON Response Example
+```
+{
+    "flip": true,
+    "flipLatched": false
+}
+```
+## Interlock - Flip Board - Latch
+### URL
+`POST` `/api/multiplug.ext.smema/1/lane/interlock/bad/flip/latch/?index=0&enable=true`
+### JSON Response Example
+```
+{
+    "flip": false,
+    "flipLatched": true
 }
 ```
 ## SMEMA I/O
